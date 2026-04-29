@@ -1,0 +1,75 @@
+.student-notification-tab {
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    overflow-x: hidden;
+}
+
+/* Toolbar */
+.student-notification-tab .notification-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+/* Description cell */
+.student-notification-tab .desc-cell {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    max-width: 100%;
+}
+
+.student-notification-tab .pinned-star {
+    color: #faad14;
+    font-size: 14px;
+}
+
+/* Attachments chip */
+.student-notification-tab .file-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 8px;
+    background: #fafafa;
+    border: 1px solid #f0f0f0;
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.student-notification-tab .file-open {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: #1890ff;
+}
+
+.student-notification-tab .file-open:hover {
+    color: #40a9ff;
+}
+
+.student-notification-tab .file-download {
+    color: rgba(0, 0, 0, 0.45);
+    margin-left: 4px;
+}
+
+.student-notification-tab .file-download:hover {
+    color: rgba(0, 0, 0, 0.88);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .student-notification-tab {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .student-notification-tab .notification-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

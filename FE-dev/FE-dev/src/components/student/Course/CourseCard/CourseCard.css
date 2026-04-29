@@ -1,0 +1,95 @@
+/* src/components/public-page/CourseCard/CourseCard.css */
+.course-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition:
+        transform 0.2s ease-in-out,
+        box-shadow 0.2s ease-in-out;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.course-card .ant-card-cover {
+    height: 180px;
+    overflow: hidden;
+}
+
+/* Container cho ảnh và tag overlay */
+.course-card-cover {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.course-card-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.course-card-category-overlay {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+    margin: 0 !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    font-weight: 500;
+}
+
+.course-card-bought-overlay {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 2;
+    margin: 0 !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    font-weight: 500;
+    background-color: #52c41a;
+    color: #fff;
+}
+
+.course-card .ant-card-body {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.course-card-content {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.course-card-title {
+    margin-bottom: 4px !important;
+}
+
+.course-card-footer {
+    padding-top: 10px;
+    border-top: 1px solid #d9d9d9;
+    margin-top: auto;
+}
+
+.course-card-price {
+    color: #1890ff !important;
+    margin-bottom: 12px !important;
+}
+
+.course-card-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.course-card-actions .ant-btn {
+    flex: 1;
+}

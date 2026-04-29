@@ -1,0 +1,119 @@
+.overview-tab-card {
+    margin: 16px 0;
+}
+
+.overview-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.overview-summary {
+    padding: 12px 16px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+
+/* Table styling */
+.overview-table .ant-table-thead > tr > th {
+    background: #fafafa;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.overview-table .ant-table-tbody > tr > td {
+    vertical-align: middle;
+}
+
+/* Fixed columns styling */
+.overview-table .ant-table-cell-fix-left {
+    background: #fff;
+    z-index: 2;
+}
+
+.overview-table .ant-table-cell-fix-left-last::after {
+    box-shadow: inset 10px 0 8px -8px rgba(0, 0, 0, 0.15);
+}
+
+/* Quiz column title */
+.quiz-column-title {
+    font-size: 12px;
+    max-width: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Score tags */
+.score-tag {
+    min-width: 45px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Hợp lệ - Valid submission (green) */
+.score-tag.valid {
+    background: #f6ffed;
+    border-color: #b7eb8f;
+    color: #52c41a;
+}
+
+/* Vi phạm - Violation detected (red) */
+.score-tag.violation {
+    background: #fff2f0;
+    border-color: #ffccc7;
+    color: #ff4d4f;
+}
+
+/* Chưa làm - Not submitted (gray) */
+.score-tag.not-submitted {
+    background: #f5f5f5;
+    border-color: #d9d9d9;
+    color: #8c8c8c;
+}
+
+/* Default for other status */
+.score-tag.default {
+    background: #e6f7ff;
+    border-color: #91d5ff;
+    color: #1890ff;
+}
+
+/* Responsive scroll */
+.overview-table .ant-table-body {
+    overflow-x: auto;
+}
+
+/* Sticky header */
+.overview-table .ant-table-header {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+}
+
+/* Row hover effect */
+.overview-table .ant-table-tbody > tr:hover > td {
+    background: #e6f7ff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .overview-summary {
+        flex-direction: column;
+    }
+
+    .overview-table .ant-table-thead > tr > th {
+        padding: 8px 4px;
+        font-size: 12px;
+    }
+
+    .overview-table .ant-table-tbody > tr > td {
+        padding: 8px 4px;
+        font-size: 12px;
+    }
+
+    .quiz-column-title {
+        max-width: 60px;
+        font-size: 11px;
+    }
+}
